@@ -40,7 +40,8 @@ export const useHeroScrollAnimation = ({ heroRef, menuBtnRef, sectionRef, contai
 
         ScrollTrigger.create({
             trigger: sectionRef.current,
-            start: 'top top',
+            // 1px antes: el enlace a #service aterriza justo en 'top top' y no lo activaría
+            start: 'top 1px',
             onEnter: () => {
                 tl.play()
             },

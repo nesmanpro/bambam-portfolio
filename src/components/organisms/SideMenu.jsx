@@ -137,8 +137,8 @@ export default function SideMenu({ className }) {
                     ref={menuRef}
                     className='pointer-events-auto z-20 flex w-full sm:w-[clamp(25rem,40vw,70rem)] max-w-2xl flex-col justify-end overflow-hidden rounded-md bg-gray-900 xl:max-w-3xl 3xl:max-w-4xl'>
 
-                    <nav className='group/nav h-full px-space-md text-menu font-bold uppercase leading-tight sm:px-space-xl flex flex-col justify-center mt-15 sm:mt-0 '>
-                        <ul className='flex flex-col gap-y-0 sm:gap-y-space-3xs'>
+                    <nav className='group/nav h-full px-space-md text-menu font-bold uppercase leading-tight sm:px-space-xl flex flex-col justify-center mt-15 sm:mt-0 [@media(max-height:500px)]:text-2xl [@media(max-height:500px)]:leading-none [@media(max-height:500px)]:justify-end [@media(max-height:500px)]:pb-3'>
+                        <ul className='flex flex-col gap-y-0 sm:gap-y-space-3xs [@media(max-height:500px)]:gap-y-0'>
 
                             {navItems.map((item, i) => (
                                 <li
@@ -159,7 +159,7 @@ export default function SideMenu({ className }) {
                             ))}
                         </ul>
                     </nav>
-                    <div className='flex flex-col items-start justify-start gap-y-space-sm px-space-md mb-space-sm sm:px-space-xl sm:pb-space-xl text-yellow-100'>
+                    <div className='flex flex-col items-start justify-start gap-y-space-sm px-space-md mb-space-sm sm:px-space-xl sm:pb-space-xl [@media(max-height:500px)]:pb-0 text-yellow-100'>
                         <div className='flex flex-col overflow-hidden'>
                             <span
                                 ref={el => (mailsRef.current[0] = el)}
