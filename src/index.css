@@ -1,5 +1,8 @@
 @import "tailwindcss";
 
+/* Pantallas bajas (móvil en horizontal) */
+@custom-variant short (@media (max-height: 500px));
+
 @theme {
 
   --breakpoint-2xl: 100rem;
@@ -52,6 +55,13 @@
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+/* Menú a pantalla completa en móvil: Safari usa este color bajo sus barras al llegar al final de la página */
+@media (width < 40rem) {
+  :root[data-menu-open] {
+    background-color: var(--color-gray-900);
+  }
 }
 
 body {
