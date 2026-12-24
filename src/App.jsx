@@ -12,6 +12,7 @@ import { About } from './sections/About';
 import { Footer } from './components/organisms/Footer';
 import SideMenu from './components/organisms/SideMenu';
 import { useHeroScrollAnimation, useInitialLoading } from './hooks/animations/useHeroAnimation';
+import { useSmoothScroll } from './hooks/animations/useSmoothScroll';
 import Preloader from './sections/Preloader';
 import { NewHero } from './sections/NewHero';
 
@@ -28,6 +29,7 @@ function App() {
   const preloaderRef = useRef();
   const navRef = useRef();
 
+  useSmoothScroll();
   useHeroScrollAnimation({ containerRef, heroRef, menuBtnRef, sectionRef });
   useInitialLoading({ containerRef, preloaderRef, navRef })
 

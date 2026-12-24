@@ -41,7 +41,7 @@ const socialItems = [
 export const Footer = () => {
 
     return (
-        <footer className='flex flex-col items-center justify-center gap-y-space-xl p-space-lg text-gray-950/80 bg-white'>
+        <footer id='contact' className='flex flex-col items-center justify-center gap-y-space-xl p-space-lg text-gray-950/80 bg-white'>
             <div className='grid w-full grid-cols-2 justify-start gap-y-space-md gap-x-space-md text-base md:grid-cols-12 '>
                 <div className='flex flex-col md:col-span-6'>
                     <h3 className='mb-space-xs flex border-b-[1.5px] border-gray-950/20 pb-space-2xs font-bold tracking-tight'>Menu</h3>

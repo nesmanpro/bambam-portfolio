@@ -9,25 +9,11 @@ export const useHeroScrollAnimation = ({ heroRef, menuBtnRef, sectionRef, contai
 
         let tl = gsap.timeline({ paused: true })
 
-        const html = document.documentElement;
-
         gsap.to(heroRef.current, {
             scale: 0.9,
             ease: 'none',
             opacity: 0,
             y: 100,
-            onStart: () => {
-                html.style.scrollBehavior = 'auto';
-            },
-            onComplete: () => {
-                html.style.scrollBehavior = 'smooth';
-            },
-            onRefresh: () => {
-                html.style.scrollBehavior = 'auto';
-                setTimeout(() => {
-                    html.style.scrollBehavior = 'smooth';
-                }, 50);
-            },
             scrollTrigger: {
                 trigger: heroRef.current,
                 start: 'top top',

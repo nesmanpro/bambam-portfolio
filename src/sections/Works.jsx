@@ -4,7 +4,6 @@ import ScrollTrigger from "gsap/ScrollTrigger"
 import gsap from "gsap"
 import SectionLayout from "../components/molecules/SectionLayout"
 import { CustomCursor } from "../components/molecules/CustomCursor"
-import useMousePosition from "../hooks/animations/useMousePosition"
 
 gsap.registerPlugin(ScrollTrigger, useGSAP)
 
@@ -13,81 +12,61 @@ const BASE = import.meta.env.BASE_URL
 
 const worksItems = [
     {
-        id: '1',
-        title: 'Cycling Class',
-        subtitle: 'React, Vite, Tailwind',
+        id: '12',
+        title: "Javi Villalta Soler",
+        subtitle: 'NextJS, Typescript, Tailwind, GSAP',
         categories: ['UI-UX', 'Development'],
-        year: '2023',
-        imgUrl: `${BASE}img/img-0.webp`,
+        year: '2026',
+        imgUrl: `${BASE}img/javi.webp`,
         bgImg: `${BASE}assets/14.jpg`,
-        url: 'https://ecommerce-roque.vercel.app/',
+        url: 'https://portfolio-javi-villasoler.vercel.app/',
         textCursor: 'View Live!'
     },
     {
-        id: '2',
-        title: "BAMBAM Talks",
-        subtitle: 'Vanilla JS, GSAP, SASS',
-        categories: ['UI-UX', 'Developing'],
-        year: '2024',
-        imgUrl: `${BASE}img/img-4.webp`,
+        id: '11',
+        title: "BOCA. Smash Burgers",
+        subtitle: 'NextJS, Typescript, Tailwind, GSAP',
+        categories: ['UI-UX', 'Development'],
+        year: '2026',
+        imgUrl: `${BASE}img/boca.webp`,
         bgImg: `${BASE}assets/14.jpg`,
-        url: 'https://js-vanilla-scroll-transitions.vercel.app/',
+        url: 'https://boca-burguer.vercel.app/',
         textCursor: 'View Live!'
     },
     {
-        id: '3',
-        title: "Dev Portfolio",
-        subtitle: 'NextJS, Typescript, Tailwind, Framer Motion',
-        categories: ['UI-UX', 'Developing'],
-        year: '2025',
-        imgUrl: `${BASE}img/img-5.webp`,
+        id: '15',
+        title: 'Cosentino x FreePower',
+        subtitle: 'WordPress, GSAP, Woosmap, Experian, SAP, Salesforce, J.P. Morgan',
+        categories: ['Ecommerce', 'Integrations'],
+        year: '2026',
+        imgUrl: `${BASE}img/freepower.webp`,
+        imgRatio: '640 / 436',
         bgImg: `${BASE}assets/14.jpg`,
-        url: 'https://github.com/nesmanpro/dev_Portfolio',
-        textCursor: 'View GitHub!'
-    },
-    {
-        id: '4',
-        title: "Nae Riviera Maya",
-        subtitle: 'React, Vite, Tailwind',
-        categories: ['UI-UX', 'Developing'],
-        year: '2023',
-        imgUrl: `${BASE}img/img-6.webp`,
-        bgImg: `${BASE}assets/14.jpg`,
-        url: 'https://www.naerivieramaya.com/',
+        url: 'https://www.cosentino.com/landings-usa/freepower/',
         textCursor: 'View Live!'
     },
     {
-        id: '5',
-        title: "Coffee Ecommerce",
-        subtitle: 'NextJS, Typescript, Tailwind, Zustand',
-        categories: ['UI-UX', 'Developing'],
-        year: '2025',
-        imgUrl: `${BASE}img/img-8.webp`,
-        bgImg: `${BASE}assets/14.jpg`,
-        url: 'https://github.com/nesmanpro/coffeeFront',
-        textCursor: 'View GitHub!'
-    },
-    {
-        id: '6',
-        title: 'Ecommerce Filters',
-        subtitle: 'Vanilla JS, CSS, HTML',
-        categories: ['Testing', 'Development'],
-        year: '2025',
-        imgUrl: `${BASE}img/img-2.webp`,
+        id: '14',
+        title: 'Cosentino',
+        subtitle: 'WordPress, Javascript, GSAP, REST APIs, Microservices, Salesforce',
+        categories: ['Frontend', 'Integrations'],
+        year: '2026',
+        imgUrl: `${BASE}img/cosentino.webp`,
+        imgRatio: '640 / 436', // más ancha que el 4/3 por defecto: evita cortar el logo
         bgImg: `${BASE}assets/15.jpg`,
-        url: 'https://github.com/nesmanpro/avoris-ptech-waveless',
-        textCursor: 'View GitHub!'
+        url: 'https://www.cosentino.com/es/',
+        textCursor: 'View Live!'
     },
     {
-        id: '10',
-        title: 'Smooth Loading',
-        subtitle: 'React, Vite, SASS, Framer Motion',
-        categories: ['Testing', 'Development'],
-        year: '2024',
-        imgUrl: `${BASE}img/img-9.webp`,
+        id: '13',
+        title: "Letsornot Portfolio",
+        subtitle: 'NextJS, Typescript, GSAP, Lenis',
+        categories: ['UI-UX', 'Development'],
+        year: '2026',
+        imgUrl: `${BASE}img/letsornot.webp`,
         bgImg: `${BASE}assets/15.jpg`,
-        url: 'https://github.com/nesmanpro/smooth_loading',
-        textCursor: 'View GitHub!'
+        url: 'https://audiovisual-design-portfolio.vercel.app/',
+        textCursor: 'View Live!'
     },
     {
         id: '7',
@@ -101,6 +80,17 @@ const worksItems = [
         textCursor: 'View GitHub!'
     },
     {
+        id: '2',
+        title: "BAMBAM Talks",
+        subtitle: 'Vanilla JS, GSAP, SASS',
+        categories: ['UI-UX', 'Developing'],
+        year: '2024',
+        imgUrl: `${BASE}img/img-4.webp`,
+        bgImg: `${BASE}assets/14.jpg`,
+        url: 'https://js-vanilla-scroll-transitions.vercel.app/',
+        textCursor: 'View Live!'
+    },
+    {
         id: '8',
         title: 'NoName Club Intro',
         subtitle: 'React, GSAP, NextJS',
@@ -112,20 +102,19 @@ const worksItems = [
         textCursor: 'View Live!'
     },
     {
-        id: '9',
-        title: 'Menu Animation',
-        subtitle: 'Vanilla JS, Vite, GSAP',
+        id: '4',
+        title: "Nae Riviera Maya",
+        subtitle: 'React, Vite, Tailwind',
         categories: ['UI-UX', 'Developing'],
-        year: '2024',
-        imgUrl: `${BASE}img/img-3.webp`,
-        bgImg: `${BASE}assets/12.jpg`,
-        url: 'https://github.com/nesmanpro/vite-gsap-responsive-menu',
-        textCursor: 'View GitHub!'
+        year: '2023',
+        imgUrl: `${BASE}img/img-6.webp`,
+        bgImg: `${BASE}assets/14.jpg`,
+        url: 'https://www.naerivieramaya.com/',
+        textCursor: 'View Live!'
     },
 ]
 
 export default function Works() {
-    const { x, y } = useMousePosition()
     const contRef = useRef(null)
     const numbersRef = useRef(null)
 
@@ -210,7 +199,7 @@ export default function Works() {
                                 onMouseLeave={handleMouseLeave}
                                 className="flex aspect-square items-center justify-center overflow-clip rounded-md p-space-md md:p-space-lg xl:p-space-2xl cursor-none relative">
                                 <img loading="lazy" className="absolute w-full h-full object-cover object-top" src={work.bgImg} alt={work.title} />
-                                <div className="w-full overflow-clip z-0 aspect-[4/3] rounded-md">
+                                <div className="w-full overflow-clip z-0 aspect-[4/3] rounded-md" style={{ aspectRatio: work.imgRatio }}>
                                     <img loading="lazy" className="w-full h-full object-cover object-top" src={work.imgUrl} alt={work.title} />
                                 </div>
 
@@ -234,7 +223,7 @@ export default function Works() {
                 </aside>
             </div>
 
-            <CustomCursor text={cursorText} x={x} y={y} visible={cursorVisible} />
+            <CustomCursor text={cursorText} visible={cursorVisible} />
         </SectionLayout>
 
     )
