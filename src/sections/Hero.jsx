@@ -142,7 +142,7 @@ export default function Hero({ ...props }) {
                             Available for freelance work
                         </p>
                         <h3 className='font-semibold text-3xl sm:text-4xl md:text-7xl uppercase text-neue '>
-                            Jan '27
+                            May '27
                         </h3>
 
                     </div>
