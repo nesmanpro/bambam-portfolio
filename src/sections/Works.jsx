@@ -12,6 +12,17 @@ const BASE = import.meta.env.BASE_URL
 
 const worksItems = [
     {
+        id: '17',
+        title: 'Curve Cycling Europe',
+        subtitle: 'NextJS, Three.js, GSAP, Lenis',
+        categories: ['UI-UX', 'Development'],
+        year: '2026',
+        imgUrl: `${BASE}img/curve.webp`,
+        bgImg: `${BASE}assets/14.jpg`,
+        url: 'https://curve-europe.vercel.app/',
+        textCursor: 'View Live!'
+    },
+    {
         id: '16',
         title: 'Aurelia',
         subtitle: 'React, Three.js, GSAP, Lenis',
