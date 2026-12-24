@@ -12,6 +12,17 @@ const BASE = import.meta.env.BASE_URL
 
 const worksItems = [
     {
+        id: '16',
+        title: 'Aurelia',
+        subtitle: 'React, Three.js, GSAP, Lenis',
+        categories: ['UI-UX', 'Development'],
+        year: '2026',
+        imgUrl: `${BASE}img/aurelia.webp`,
+        bgImg: `${BASE}assets/14.jpg`,
+        url: 'https://jewery-tricopteros.vercel.app/',
+        textCursor: 'View Live!'
+    },
+    {
         id: '12',
         title: "Javi Villalta Soler",
         subtitle: 'NextJS, Typescript, Tailwind, GSAP',
@@ -114,8 +125,12 @@ const worksItems = [
     },
 ]
 
+// Decenas del contador: 0 para 1-9, 1 para 10-19...
+const TENS = Array.from({ length: Math.floor(worksItems.length / 10) + 1 }, (_, i) => i)
+
 export default function Works() {
     const contRef = useRef(null)
+    const tensRef = useRef(null)
     const numbersRef = useRef(null)
 
     const [cursorVisible, setCursorVisible] = useState(false);
@@ -136,26 +151,25 @@ export default function Works() {
         const total = worksItems.length;
 
         containers.forEach((container, index) => {
-            const percent = -(100 / total) * index
+            const showNumber = () => {
+                gsap.to(numbersRef.current, {
+                    yPercent: -(100 / total) * index,
+                    ease: "power2.out",
+                    duration: 0.5,
+                })
+                gsap.to(tensRef.current, {
+                    yPercent: -(100 / TENS.length) * Math.floor((index + 1) / 10),
+                    ease: "power2.out",
+                    duration: 0.5,
+                })
+            }
 
             ScrollTrigger.create({
                 trigger: container,
                 start: "top center",
                 end: "bottom center",
-                onEnter: () => {
-                    gsap.to(numbersRef.current, {
-                        yPercent: percent,
-                        ease: "power2.out",
-                        duration: 0.5,
-                    })
-                },
-                onEnterBack: () => {
-                    gsap.to(numbersRef.current, {
-                        yPercent: percent,
-                        ease: "power2.out",
-                        duration: 0.5,
-                    })
-                },
+                onEnter: showNumber,
+                onEnterBack: showNumber,
             })
         })
 
@@ -175,11 +189,17 @@ export default function Works() {
 
             <div ref={contRef} className="grid grid-cols-12 pt-space-lg gap-space-md h-full">
                 <div className="sticky top-12 col-span-5 hidden h-fit w-full overflow-hidden text-[22vw] font-normal leading-[0.8] md:flex">
-                    <span className="relative">0</span>
+                    <span className="relative">
+                        {/* El 0 invisible reserva el ancho y el alto de la cifra */}
+                        <span className="invisible">0</span>
+                        <div ref={tensRef} className="absolute left-0 top-0 flex w-full flex-col text-right">
+                            {TENS.map(ten => <span key={ten}>{ten}</span>)}
+                        </div>
+                    </span>
                     <span className="relative">
                         <div ref={numbersRef} className="absolute left-0 flex flex-col">
                             {worksItems.map((work, idx) => (
-                                <span key={work.id} data-number-index={idx} className={`left-0`}>{idx + 1}.</span>
+                                <span key={work.id} data-number-index={idx} className={`left-0`}>{(idx + 1) % 10}.</span>
                             ))}
                         </div>
                     </span>
