@@ -163,7 +163,7 @@ export default function SideMenu({ className }) {
                         <div className='flex flex-col overflow-hidden'>
                             <span
                                 ref={el => (mailsRef.current[0] = el)}
-                                className='text-left text-base-small font-bold uppercase 2xl:text-base'>Email Adress</span>
+                                className='text-left text-base-small font-bold uppercase 2xl:text-base'>Email Address</span>
                             <a ref={el => (mailsRef.current[1] = el)}
                                 href="mailto:hola@nesmanpro.com">
                                 <TextAnimate>

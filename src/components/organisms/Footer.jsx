@@ -81,7 +81,7 @@ export const Footer = () => {
             <div className='flex items-end justify-between gap-x-fluid md:grid md:grid-cols-12 w-full'>
                 <span className='flex flex-col text-heading-3 font-bold leading-space-md tracking-tight sm:order-first sm:text-heading-3 md:col-span-6'>
                     <span>
-                        &copy; 2025&nbsp;
+                        &copy; 2027&nbsp;
                         <br className='block lg:hidden' />
                         Lucas BamBam
                     </span>

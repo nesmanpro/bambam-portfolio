@@ -112,7 +112,7 @@ export default function Hero({ ...props }) {
                             <div ref={btnRef} className='overflow-hidden'>
                                 <button className='w-fit bg-gray-900/80 text-gray-50 px-5 py-2 rounded-full font-semibold pointer-events-auto'>
                                     <TextAnimate>
-                                        <a href='mailto:hola@nesmanpro.es' target='_blank' className='flex items-center gap-1'>
+                                        <a href='mailto:hola@nesmanpro.com' target='_blank' className='flex items-center gap-1'>
                                             Talk to Me
                                             <Arrow className='size-4 text-white rotate-45' />
                                         </a>
@@ -142,7 +142,7 @@ export default function Hero({ ...props }) {
                             Available for freelance work
                         </p>
                         <h3 className='font-semibold text-3xl sm:text-4xl md:text-7xl uppercase text-neue '>
-                            July '25
+                            Jan '27
                         </h3>
 
                     </div>
