@@ -3,8 +3,8 @@ FROM node:20-alpine AS build
 
 WORKDIR /app
 
-# Ruta pública de la app: en el VPS se sirve bajo nesmanpro.com/dev/
-ARG VITE_BASE=/dev/
+# Ruta pública de la app: raíz de nesmanpro.com (/dev/ sirve la misma página)
+ARG VITE_BASE=/
 ENV VITE_BASE=$VITE_BASE
 
 # Instalar dependencias exactas del lockfile

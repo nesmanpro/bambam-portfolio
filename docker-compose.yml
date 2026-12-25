@@ -1,10 +1,10 @@
-# Despliegue en el VPS (/srv/projects/dev-portfolio), detrás de nginx_proxy en nesmanpro.com/dev/
+# Despliegue en el VPS (/srv/projects/dev-portfolio), detrás de nginx_proxy en nesmanpro.com/ y nesmanpro.com/dev/
 services:
   dev-portfolio-front:
     build:
       context: .
       args:
-        VITE_BASE: /dev/
+        VITE_BASE: /
     container_name: dev_portfolio_front
     restart: always
     ports:

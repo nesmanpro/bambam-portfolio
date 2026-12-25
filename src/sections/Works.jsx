@@ -7,7 +7,7 @@ import { CustomCursor } from "../components/molecules/CustomCursor"
 
 gsap.registerPlugin(ScrollTrigger, useGSAP)
 
-// Raíz pública: "/" en Vercel, "/dev/" en el VPS (VITE_BASE)
+// Raíz pública: "/" salvo que se compile con VITE_BASE
 const BASE = import.meta.env.BASE_URL
 
 const worksItems = [

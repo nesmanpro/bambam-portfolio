@@ -33,6 +33,6 @@ jobs:
             curl -fsS -o /dev/null http://localhost:5273/ && break
             sleep 2
           done
-          # El HTML debe pedir los assets bajo /dev/ (si no, la web sale en blanco)
-          curl -fsS http://localhost:5273/ | grep -q '/dev/assets/'
+          # El HTML debe pedir los assets desde la raíz (si no, la web sale en blanco)
+          curl -fsS http://localhost:5273/ | grep -q 'src="/assets/'
           curl -fsS -o /dev/null http://localhost:5273/profilepic.jpg
