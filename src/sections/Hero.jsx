@@ -84,13 +84,13 @@ export default function Hero({ ...props }) {
             <div className='flex flex-col h-svh md:gap-y-space-lg md:gap-0 w-full left-0 p-space-md  md:px-16'>
 
                 <div className='mt-0 md:mt-20 h-full flex items-baseline-last md:items-center overflow-clip'>
-                    <h1 className='sr-only'>I'm BamBam</h1>
-                    <h1 ref={txtRef} aria-hidden='true' className="mobile-landscape md:hidden font-bold text-8xl w-full break-words leading-18">
+                    <h1 className='sr-only'>ImBamBam, graphic designer and web developer</h1>
+                    <div ref={txtRef} aria-hidden='true' className="mobile-landscape md:hidden font-bold text-8xl w-full break-words leading-18">
                         Im&#8203;Bam&#8203;Bam
                         <span className="text-7xl align-top">
                             &copy;
                         </span>
-                    </h1>
+                    </div>
                     <HeroImg svgRef={svgRef} className='mobile-landscape hero-svg w-full text-gray-900 hidden md:block' />
                 </div>
 

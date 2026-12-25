@@ -229,9 +229,9 @@ export default function Works() {
                                 onMouseEnter={() => handleMouseEnter(work.textCursor)}
                                 onMouseLeave={handleMouseLeave}
                                 className="flex aspect-square items-center justify-center overflow-clip rounded-md p-space-md md:p-space-lg xl:p-space-2xl cursor-none relative">
-                                <img loading="lazy" className="absolute w-full h-full object-cover object-top" src={work.bgImg} alt={work.title} />
+                                <img loading="lazy" className="absolute w-full h-full object-cover object-top" src={work.bgImg} alt="" />
                                 <div className="w-full overflow-clip z-0 aspect-[4/3] rounded-md" style={{ aspectRatio: work.imgRatio }}>
-                                    <img loading="lazy" className="w-full h-full object-cover object-top" src={work.imgUrl} alt={work.title} />
+                                    <img loading="lazy" className="w-full h-full object-cover object-top" src={work.imgUrl} alt={`${work.title} website preview`} />
                                 </div>
 
                             </a>

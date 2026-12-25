@@ -13,7 +13,7 @@ export const About = () => {
     const contRef = useRef()
 
     useGSAP(() => {
-        const title = contRef.current.querySelector('header h1');
+        const title = contRef.current.querySelector('header h2');
         const subtitle = contRef.current.querySelector('.split-subtitle');
         const description = contRef.current.querySelector('.split-description');
 
@@ -61,14 +61,14 @@ export const About = () => {
 
             <header className="grid grid-cols-12 gap-x-fluid">
                 <Arrow className='hidden lg:flex size-20 rotate-135' />
-                <h1 className='font-bold flex uppercase section-heading text-heading-1-alt max-[380px]:text-[11.5vw] md:text-heading-1 lg:text-heading-1-alt xl:text-heading-1 leading-[.8em] w-full col-span-full lg:col-span-7 lg:col-start-6 '>Designer, developer, creative /</h1>
+                <h2 className='font-bold flex uppercase section-heading text-heading-1-alt max-[380px]:text-[11.5vw] md:text-heading-1 lg:text-heading-1-alt xl:text-heading-1 leading-[.8em] w-full col-span-full lg:col-span-7 lg:col-start-6 '>Designer, developer, creative /</h2>
             </header>
 
             <div className='flex flex-col grid-cols-12 md:grid gap-fluid'>
 
                 <div className="pointer-events-none z-0 col-span-4 flex aspect-square w-full items-center overflow-clip md:aspect-auto md:items-end">
 
-                    <img className='aspect-auto w-full object-cover object-center rounded-lg' src={imgProfile} alt="Headshot of Lucas Bam bam a white t-shirt against a black background" />
+                    <img className='aspect-auto w-full object-cover object-center rounded-lg' src={imgProfile} alt="Black and white portrait of BamBam in a white t-shirt" />
                 </div>
 
                 <div className='col-span-7 col-start-6 flex flex-col gap-y-space-lg lg:gap-y-space-xl '>
